@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@KDFW" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@KRIV" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@KTTV" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@WAGATV" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@WFXT" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@WNYW" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@WTTG" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fox.us@WTXFTV" site_id="fox--eastern/1229">FOX - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@KNTV" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@KXASTV" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WJAR" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WKYC" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WMAQTV" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WPXI" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WTVJ" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBC.us@WVIT" site_id="nbc--central/9912">NBC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@KGTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@KMGHTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@KTRKTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@WEWSTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@WFTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@WSBTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABC.us@WSOCTV" site_id="abc--central/9910">ABC - Central</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@KIROTV" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@KMOV" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@KWTVDT" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@WFSB" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CBS.us@WJAXTV" site_id="cbs--eastern/1225">CBS - Eastern</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="PBS.us@East" site_id="9233004141">PBS HD</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="PBS.us@KMOSTV" site_id="9233004141">PBS HD</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="PBS.us@WJXT" site_id="9233004141">PBS HD</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="TheCW.us@KWCHDT" site_id="9233011398">CW Network National</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="TheCW.us@WWBT" site_id="9233011398">CW Network National</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="IONTV.us@East" site_id="9233011910">ION</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@East" site_id="univision--eastern-feed-hd/8136">Univision - Eastern Feed HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Univision.us@West" site_id="univision--pacific-feed-hd/8137">Univision - Pacific Feed HD</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="MNT.us@KCTV" site_id="9233001847">MyNetworkTV National</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="MNT.us@KPTV" site_id="9233001847">MyNetworkTV National</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="MNT.us@WFLD" site_id="9233001847">MyNetworkTV National</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="MNT.us@WOIO" site_id="9233001847">MyNetworkTV National</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CNN.us@SD" site_id="cnn/70">CNN</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CNN.us@HD" site_id="cnn/70">CNN</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="CNNHeadlines.us@SD" site_id="66b4fcc2530e39ea2ee79545">CNN Headlines</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ABCNewsLive.us@SD" site_id="abc-news-live/36224">ABC News Live</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="CBSNews247.us@SD" site_id="5a6b92f6e22a617379789618">CBS News 24/7</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="NBCNewsNOW.us@SD" site_id="5df97894467dfa00091c873c">NBC News NOW</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="LiveNOWfromFOX.us@SD" site_id="63d025db4e83e700086eaa96">LiveNOW from FOX</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NewsmaxTV.us@SD" site_id="newsmax-tv/16818">NewsMax TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="HLN.us@SD" site_id="hln-hd/6994">HLN HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BloombergTV.us@US" site_id="bloomberg-tv-usa/1856">Bloomberg TV USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ScrippsNews.us@SD" site_id="scripps-news/5999">Scripps News</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="YahooFinance.us@SD" site_id="5f170f01b898490041b49dd1">Yahoo Finance</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CNNInternational.us@Europe" site_id="cnn-international-north-america/3008">CNN International North America</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TODAYAllDay.us@SD" site_id="5d695f7db53adf96b78e7ce3">TODAY All Day</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TheWeatherChannel.us@SD" site_id="the-weather-channel-hd/5599">The Weather Channel HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoxWeather.us@SD" site_id="fox-weather/37620">Fox Weather</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="AccuWeatherNOW.us@SD" site_id="accuweather-hd/7335">AccuWeather HD</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="USATODAY.us@SD" site_id="60df3e18541143002f3b8607">USA TODAY</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="CheddarNews.us@SD" site_id="5f6b8e5900b0950040d0f2af">Cheddar</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPN.us@HD" site_id="espn-hd/3036">ESPN HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPN2.us@HD" site_id="espn2-hd/3379">ESPN2 HD</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="FoxSports1.us@HD" site_id="9233008440">FOX Sports 1</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="NFLChannel.us@SD" site_id="5ced7d5df64be98e07ed47b6">NFL Channel</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NBATV.us@SD" site_id="nba-tv-usa-hd/5645">NBA TV USA HD</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="MLB.us@SD" site_id="5e66968a70f34c0007d050be">MLB</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NHLNetwork.us@SD" site_id="nhl-network-usa/14156">NHL Network USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ESPNU.us@HD" site_id="espn-u/3331">ESPN U</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="BigTenNetwork.us@SD" site_id="big-ten-network-hd/4500">Big Ten Network HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="SECNetwork.us@SD" site_id="sec-network-hd/13712">SEC Network HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TennisChannel.us@SD" site_id="the-tennis-channel-hd/7051">The Tennis Channel HD</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PGATour.us@SD" site_id="5de94dacb394a300099fa22a">PGA TOUR</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="CBSSportsHQ.us@SD" site_id="5e9f2c05172a0f0007db4786">CBS Sports HQ</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="NBCSportsNOW.us@SD" site_id="5fc70600598c41002da3dd43">NBC Sports NOW</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="WillowSports.us@SD" site_id="66fbf9cf128ab3f65b259bcb">Willow Sports</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD" site_id="63a0e33a45264d000850ed7e">Golazo Network</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="beINSPORTSXTRA.us@SD" site_id="60a53634126de9002e694bc4">beIN SPORTS XTRA</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="FuboSportsNetwork.us@SD" site_id="5fc705f68aba71002d8b7b37">Fubo Sports Network</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="FuboSportsNetwork.us@HD" site_id="5fc705f68aba71002d8b7b37">Fubo Sports Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="YesNetwork.us@SD" site_id="yes-network/1953">YES Network</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="MarqueeSportsNetwork.us@SD" site_id="113776">Marquee Sports Network</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Stadium.us@SD" site_id="5f6142d2fc6ce20041ec3c92">Stadium</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="ESPN8TheOcho.us@ESPN8TheOchoHD" site_id="Roku/all#aad0f36f2f811fc2f0491d3a7b51285e">ESPN8 The Ocho</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoxDeportes.us@SD" site_id="fox-deportes-hd/10502">Fox Deportes HD</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="DraftKingsNetwork.us@SD" site_id="Roku/all#5976983fa00953dab911a0ebea932943">DraftKings</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PokerGo.us@US" site_id="5fc54366b04b2300072e31af">PokerGO</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="WorldPokerTour.us@US" site_id="5616f9c0ada51f8004c4b091">World Poker Tour</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TNT.us@East" site_id="tnt--eastern-feed/347">TNT - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TNT.us@West" site_id="tnt--pacific-feed/2252">TNT - Pacific Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TBS.us@East" site_id="tbs--east-hd/6090">TBS - East HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TBS.us@West" site_id="tbs--pacific-hd/6231">TBS - Pacific HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Bravo.us@East" site_id="bravo-usa--eastern-feed/646">Bravo USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="E.us@East" site_id="e-entertainment-usa--eastern-feed/617">E! Entertainment USA - Eastern Feed</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="ParamountNetwork.us@East" site_id="9233013810">Paramount Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ComedyCentral.us@CA" site_id="comedy-central-hd--eastern-feed/6957">Comedy Central HD - Eastern Feed</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ComedyCentralPlutoTV.us@US" site_id="5ca671f215a62078d2ec0abf">Comedy Central Pluto TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="MTV.us@East" site_id="mtv-usa--eastern-feed/656">MTV USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="FoodNetwork.us@East" site_id="food-network-usa--eastern-feed/1054">Food Network USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="truTV.us@East" site_id="trutv-usa--east-hd/6996">truTV USA - East HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="truTV.us@West" site_id="trutv-usa--pacific-hd/18808">truTV USA - Pacific HD</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="BETPlutoTV.us@US" site_id="5ca670f6593a5d78f0e85aed">BET Pluto TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="VH1.us@East" site_id="vh1--eastern-feed/663">VH1 - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="WeTV.us@East" site_id="we-womens-entertainment--eastern/664">WE (Women&apos;s Entertainment) - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OWN.us@East" site_id="oprah-winfrey-network-usa-eastern/1159">Oprah Winfrey Network USA Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CMT.us@East" site_id="cmt-us--eastern-feed-hd/6344">CMT US - Eastern Feed HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="IFC.us@East" site_id="independent-film-channel-us-hd/6215">Independent Film Channel US HD</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="INSP.us@SD" site_id="11066">INSP</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="GameShowNetwork.us@East" site_id="9200019858">Game Show Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CourtTV.us@SD" site_id="court-tv-network/33650">Court TV Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CookingChannel.us@SD" site_id="the-cooking-channel-hd/8113">The Cooking Channel HD</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TribecaChannel.us@SD" site_id="60ede94f7da2ef002c55ce9b">Tribeca Channel</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TMZ.us@SD" site_id="63e2ca44203bafbef831a152">TMZ</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Fuse.us@East" site_id="fuse-tv--eastern-feed/1486">FUSE TV - Eastern feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Revolt.us@SD" site_id="revolt-tv/11301">Revolt TV</channel>
+  <channel site="ontvtonight.com" lang="en" xmltv_id="Bounce.us@SD" site_id="us#69043286/bounce-tv">Bounce TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Comet.us@SD" site_id="comet-tv/16811">Comet TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Charge.us@SD" site_id="charge/15228">CHARGE!</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="AdultSwim.us@West" site_id="110135">[adult swim]West</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="LogoPlutoTV.us@SD" site_id="5ce5a8954311f992edbe1da2">Logo Pluto TV</channel>
+  <channel site="mi.tv" lang="es" xmltv_id="BYUTV.us@SD" site_id="pe#byutv">BYUtv</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="VICETV.us@SD" site_id="9233002242">VICE</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="SpikePlutoTV.us@SD" site_id="5812bcc8237a6ff45d16c407">Spike Pluto TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Cinemax.us@West" site_id="cinemax--pacific-feed/1215">Cinemax - Pacific Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TCM.us@East" site_id="turner-classic-movies-usa/176">Turner Classic Movies USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="TCM.us@West" site_id="turner-classic-movies-usa/176">Turner Classic Movies USA</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Starz.us@West" site_id="starz--pacific/1217">Starz - Pacific</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="StarzComedy.us@East" site_id="starz-comedy--eastern/4223">Starz Comedy - Eastern</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="ShowtimeFamilyZone.us@East" site_id="showtime-family-zone--eastern/1956">Showtime Family Zone - Eastern</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ParamountMovieChannel.us@SD" site_id="5cb0cae7a461406ffe3f5213">Paramount Movie Channel</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="HallmarkMoviesMore.us@SD" site_id="628e685ba3811100070551a8">Hallmark Movies &amp; More</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="MovieSphere.us@US" site_id="5fb84bc1b7ad2d002dcb735f">MOVIESPHERE</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVActionMovies.us@CA" site_id="62ea3c2e4823db00072788ed">Pluto TV Action Movies</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVComedyMovies.us@CA" site_id="62ea3d24b8e02600071fa296">Pluto TV Comedy Movies</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVDramaMovies.us@CA" site_id="62bdb0bcd707b9000739d2e5">Pluto TV Drama Movies</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVThrillers.us@US" site_id="5b4e69e08291147bd04a9fd7">Pluto TV Thrillers</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVHorror.us@US" site_id="569546031a619b8f07ce6e25">Pluto TV Horror</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ParamountPlusPicks.us@SD" site_id="5ff8c708653d080007361b14">Paramount+ Picks</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="AMCThrillers.us@SD" site_id="5fc705e2a2236e002d69f36d">AMC Thrillers</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="StoriesbyAMC.us@SD" site_id="5e8254118601b80007b4b7ae">Stories by AMC</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="GravitasMovies.us@SD" site_id="5efe1de7e0b3f5003f5d9f8e">Gravitas Movies</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="HiYAH.us@SD" site_id="5f64c4ef35f612003f6ffe30">Hi-YAH!</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="ShoutFactoryTV.us@SD" site_id="111132">Shout Factory TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DiscoveryChannel.us@East" site_id="discovery-channel-us--eastern-feed/649">Discovery Channel (US) - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NationalGeographic.us@East" site_id="national-geographic-us--eastern/657">National Geographic US - Eastern</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="History.us@East" site_id="9233008002">History</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="AnimalPlanet.us@East" site_id="animal-planet-us--east/645">Animal Planet US - East</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="InvestigationDiscovery.us@East" site_id="investigation-discovery-usa--eastern/2090">Investigation Discovery USA - Eastern</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PBSNature.us@SD" site_id="640a64bd73e013000893d4e0">PBS Nature</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="SmithsonianChannelSelects.us@SD" site_id="5f21ea08007a49000762d349">Smithsonian Channel Selects</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="DestinationAmerica.us@SD" site_id="9200009245">Destination America</channel>
+  <channel site="tvguide.com" lang="en" xmltv_id="CrimePlusInvestigation.us@SD" site_id="9233003673">Crime &amp; Investigation Network</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="AmericanHeroesChannel.us@SD" site_id="american-heroes-channel/2035">American Heroes Channel</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="Mythbusters.us@UK" site_id="66e0b4866ad04d0008fff4d8">MythBusters</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="MagellanTVNow.us@SD" site_id="SamsungTVPlus/us#USAJ340000677">MagellanTV Wildest</channel>
+  <channel site="tvtv.us" lang="en" xmltv_id="MilitaryHistory.us@SD" site_id="48999">Military History Channel</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVHistory.us@US" site_id="5a4d35dfa5c02e717a234f86">Pluto TV History</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVScience.us@US" site_id="563a970aa1a1f7fe7c9daad7">Pluto TV Science</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="SamsungWildlife.us@SD" site_id="SamsungTVPlus/us#USBA3000043LH">Samsung Wild Life</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="PopularScience.us@SD" site_id="656fb850cb7e8e6a9bc3f36e">Popular Science</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="OutdoorChannel.us@HD" site_id="outdoor-channel-us-hd/4638">Outdoor Channel US HD</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="OutsideTV.us@SD" site_id="629e522ed1bc5f1b16c6b98d">Outside</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="TED.us@SD" site_id="62ab5aabbb869dd0df6a3487">TED</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="DisneyChannel.us@East" site_id="disney--eastern-feed/595">Disney - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CartoonNetwork.us@East" site_id="cartoon-network-usa--eastern-feed/661">Cartoon Network USA - Eastern Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="CartoonNetwork.us@West" site_id="cartoon-network-usa--pacific-feed/1209">Cartoon Network USA - Pacific Feed</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="NickJr.us@East" site_id="nick-jr--east/1969">Nick Jr. - East</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="NickelodeonPlutoTV.us@SD" site_id="5ca673e0d0bd6c2689c94ce3">Nickelodeon Pluto TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Nicktoons.us@East" site_id="nicktoons--east/2010">Nicktoons - East</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="NickJrPlutoTV.us@US" site_id="5ca6748a37b88b269472dad9">Nick Jr. Pluto TV</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="Boomerang.us@SD" site_id="boomerang-hd/16413">Boomerang HD</channel>
+  <channel site="tvpassport.com" lang="en" xmltv_id="PBSKids.us@SD" site_id="pbs-kids-247/31867">PBS KIDS 24/7</channel>
+  <channel site="toonamiaftermath.com" lang="en" xmltv_id="ToonamiAftermath.us@East" site_id="Toonami Aftermath EST">Toonami Aftermath East</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="BabySharkTV.us@SD" site_id="60faffc3fbbc120007fc4376">Baby Shark TV</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="RyanandFriends.us@SD" site_id="5fb584b7613a31000789de5a">Ryan and Friends</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="KartoonChannel.us@SD" site_id="60fb040d4795a6000762fe8f">Kartoon Channel!</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PlutoTVAnime.us@US" site_id="5812b7d3249444e05d09cc49">Pluto TV Anime</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="Crunchyroll.us@SD" site_id="Roku/all#307b3b9ea321539b9688148fc97a8bfd">Crunchyroll</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TotallyTurtles.us@US" site_id="5d0c16d686454ead733d08f8">TOTALLY TURTLES</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="SonicTV.us@SD" site_id="62ba4aaff663580a7238f327">Sonic TV</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="YuGiOh.us@SD" site_id="5f4ec10ed9636f00089b8c89">Yu-Gi-Oh!</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ThePriceIsRight.us@HD" site_id="643f035d5a0cd50008361534">The Price Is Right</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TheJudgeJudyChannel.us@SD" site_id="6283d51144ad8f0007fa382d">The Judge Judy Channel</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="GordonRamsaysHellsKitchen.us@SD" site_id="5b4e99f4423e067bd6df6903">Gordon Ramsay&apos;s Hell&apos;s Kitchen</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="BarRescue.us@SD" site_id="60a3d889a5b3690008dc7fe8">Bar Rescue</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="Survivor.us@SD" site_id="5f21e7b24744c60007c1f6fc">Survivor</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TheAmazingRace.us@SD" site_id="5f21e8a6e2f12b000755afdb">The Amazing Race</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="CSI.us@SD" site_id="5efbd29e4aa26700076c0d06">CSI</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="BlueBloods.us@SD" site_id="61b3b8c645b45d0007a9bb8d">Blue Bloods</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TheWalkingDeadUniverse.us@SD" site_id="62fa8176b9884200074ef5ae">The Walking Dead Universe</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="SNLVault.us@SD" site_id="5fc70600598c41002da3dd34">SNL Vault</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="SouthPark.us@CA" site_id="64edf6eaa7ec0d000812f58c">South Park</channel>
+  <channel site="pluto.tv" lang="de" xmltv_id="Cheers.us@CA" site_id="611e7f224676bf00076a4d8d">Cheers</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="HappyDays.us@SD" site_id="5f7794162a4559000781fc12">Happy Days</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="TheBobRossChannel.us@SD" site_id="5f36d726234ce10007784f2a">The Bob Ross Channel</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="UnsolvedMysteries.us@US" site_id="5b4e96a0423e067bd6df6901">Unsolved Mysteries</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Dateline247.us@SD" site_id="5fc70600598c41002da3dd19">Dateline</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="48Hours.us@US" site_id="Roku/all#e1df79771ae4850c0e48ecc6284065d0">48 Hours</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="WildNOut.us@SD" site_id="5d48678d34ceb37d3c458a55">Wild &apos;N Out</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="JerseyShore.us@SD" site_id="609bfa51fbecc1000733152e">Jersey Shore</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="InkMaster.us@SD" site_id="60807fd5db701400078219c2">Ink Master</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="DealorNoDeal.us@SD" site_id="5e9debf8c881310007d7bde1">Deal or No Deal</channel>
+  <channel site="i.mjh.nz" lang="en" xmltv_id="FearFactor.us@US" site_id="Roku/all#8ab612dd8b845046b641f38c1412303d">Fear Factor</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="AmericasTestKitchen.us@SD" site_id="5e84f54a82f05300080e6746">America&apos;s Test Kitchen</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="ThisOldHouse.us@SD" site_id="5d51e791b7dba3b2ae990ab2">This Old House</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="AntiquesRoadshowUK.us@SD" site_id="5ce44810b421747ae467b7cd">Antiques Roadshow UK</channel>
+  <channel site="pluto.tv" lang="en" xmltv_id="PBSAntiquesRoadshow.us@SD" site_id="636c2b3c55d2e700074105c4">PBS Antiques Roadshow</channel>
+  <channel site="plex.tv" lang="en" xmltv_id="Tastemade.us@US" site_id="66311d1a707bae70101ec757">Tastemade</channel>
+</channels>
