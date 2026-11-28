@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://blaezroid.github.io/English-TV/guide.xml.gz" url-tvg="https://blaezroid.github.io/English-TV/guide.xml.gz"
+#EXTM3U x-tvg-url="https://blaezroid.github.io/TV-Guide/guide.xml.gz" url-tvg="https://blaezroid.github.io/TV-Guide/guide.xml.gz"
 #EXTINF:-1 tvg-id="Fox.us@KDFW" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="US 1 - Broadcast Networks",Fox (United States) KDFW
 https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://imgx.fubo.tv/station_logos/fox_c.png" group-title="US 1 - Broadcast Networks",Fox (United States) KRIV
